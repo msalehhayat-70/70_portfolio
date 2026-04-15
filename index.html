@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUHAMMAD SALEH HAYAT | Web Developer & AI Specialist</title>
+    <meta name="description"
+        content="Portfolio of Muhammad Saleh Hayat - Web Developer specializing in Agentic AI and Automation.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body data-theme="dark">
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">My Portfolio</a>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div style="display: flex; align-items: center; gap: 4rem;" class="hero-flex">
+                <div class="hero-content">
+                    <span class="hero-badge reveal">Open for collaboration</span>
+                    <h1 class="reveal">I'm <span>MUHAMMAD SALEH HAYAT</span></h1>
+                    <h2 style="font-size: 1.5rem; color: var(--text-muted); margin-bottom: 1rem;" class="reveal">Web
+                        Developer | AI Automation & Agentic AI</h2>
+                    <p class="reveal">Building intelligent systems and modern web solutions. Specialized in creating
+                        scalable, automated, and high-performance applications.</p>
+                    <div class="cta-group reveal">
+                        <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <div class="profile-wrapper">
+                        <div class="profile-blob"></div>
+                        <img src="assets/profile.png" alt="Muhammad Saleh Hayat">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>I am a passionate Web Developer and AI Enthusiast with a focus on building real-world
+                        applications that solve complex problems. My journey involves a blend of modern web technologies
+                        and the exciting world of Agentic AI.</p>
+                    <p>With experience in developing platforms ranging from online course portals to AI-driven
+                        automation tools, I strive to create systems that are not just functional but intelligent. I am
+                        constantly learning and adapting to the latest tech trends to deliver cutting-edge solutions.
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Web Development</span>
+                        <span class="skill-tag">Agentic AI</span>
+                        <span class="skill-tag">Automation</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                    </div>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="skill-card" style="margin-bottom: 1.5rem; padding: 1.5rem;">
+                        <h3>Professional Summary</h3>
+                        <p style="margin-top: 1rem;">Specialized in building full-stack applications with a deep
+                            interest in AI integration and intelligent agent systems.</p>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="skill-card" style="padding: 1rem;">
+                            <h4 style="color: var(--primary);">20+</h4>
+                            <p>Projects</p>
+                        </div>
+                        <div class="skill-card" style="padding: 1rem;">
+                            <h4 style="color: var(--primary);">AI</h4>
+                            <p>Focused</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Featured Projects</h2>
+                <p style="color: var(--text-muted);">Explore some of my best work in Web and AI</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="filter-container reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="ai">AI / Automation</button>
+                <button class="filter-btn" data-filter="desktop">Desktop / C#</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- LearnSphere -->
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-content">
+                        <div style="color: var(--primary); margin-bottom: 1rem;"><i
+                                class="fas fa-graduation-cap fa-2x"></i></div>
+                        <h3>LearnSphere</h3>
+                        <p>A comprehensive platform like Coursera or Udemy designed for online learning, featuring
+                            course management and student portals.</p>
+                        <div class="project-footer">
+                            <div class="skills-tags">
+                                <span class="skill-tag" style="font-size: 0.7rem;">React</span>
+                                <span class="skill-tag" style="font-size: 0.7rem;">Node</span>
+                            </div>
+                            <a href="https://github.com/msalehhayat-70/Online-Course-Portal-Learnsphere"
+                                class="project-link" target="_blank">Repo <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AgroSmart -->
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-content">
+                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-leaf fa-2x"></i></div>
+                        <h3>AgroSmart</h3>
+                        <p>A mobile-optimized application designed for farmers to improve productivity and track crop
+                            health using smart analytics.</p>
+                        <div class="project-footer">
+                            <div class="skills-tags">
+                                <span class="skill-tag" style="font-size: 0.7rem;">Flutter</span>
+                                <span class="skill-tag" style="font-size: 0.7rem;">Firebase</span>
+                            </div>
+                            <a href="https://github.com/msalehhayat-70/AgroSmart" class="project-link"
+                                target="_blank">Repo <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VideoQuest -->
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-content">
+                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-video fa-2x"></i>
+                        </div>
+                        <h3>VideoQuest</h3>
+                        <p>A multi-platform video downloader for Facebook, TikTok, YouTube, and Instagram with a clean,
+                            responsive UI.</p>
+                        <div class="project-footer">
+                            <div class="skills-tags">
+                                <span class="skill-tag" style="font-size: 0.7rem;">JS</span>
+                                <span class="skill-tag" style="font-size: 0.7rem;">API</span>
+                            </div>
+                            <a href="https://github.com/msalehhayat-70/Video-Quest" class="project-link"
+                                target="_blank">Repo <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Chatbot -->
+                <div class="project-card reveal" data-category="ai">
+                    <div class="project-content">
+                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-robot fa-2x"></i>
+                        </div>
+                        <h3>AI Chatbot (C#)</h3>
+                        <p>Intelligent chatbot built using C#, integrating advanced NLP capabilities to interact with
+                            users effectively.</p>
+                        <div class="project-footer">
+                            <div class="skills-tags">
+                                <span class="skill-tag" style="font-size: 0.7rem;">C#</span>
+                                <span class="skill-tag" style="font-size: 0.7rem;">NLP</span>
+                            </div>
+                            <a href="https://github.com/msalehhayat-70/AIChatbotusingCsharp" class="project-link"
+                                target="_blank">Repo <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banking System -->
+                <div class="project-card reveal" data-category="desktop">
+                    <div class="project-content">
+                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-university fa-2x"></i>
+                        </div>
+                        <h3>Banking System</h3>
+                        <p>A robust desktop application for managing banking operations, accounts, and secure
+                            transactions built with C#.</p>
+                        <div class="project-footer">
+                            <div class="skills-tags">
+                                <span class="skill-tag" style="font-size: 0.7rem;">.NET</span>
+                                <span class="skill-tag" style="font-size: 0.7rem;">WinForms</span>
+                            </div>
+                            <a href="https://github.com/msalehhayat-70/Banking-Management-System" class="project-link"
+                                target="_blank">Repo <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="background: var(--nav-bg);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Technical Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>HTML5, CSS3, JavaScript, React, Node.js</p>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI & Automation</h3>
+                    <p>Agentic AI, LLM Integration, Python, Automation Scripts</p>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-cube"></i>
+                    <h3>C# Development</h3>
+                    <p>.NET Core, WinForms, C# Desktop Apps</p>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Problem Solving</h3>
+                    <p>Algorithms, Data Structures, Efficient System Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Showcase -->
+    <section>
+        <div class="container">
+            <div class="github-banner reveal">
+                <div class="github-info">
+                    <h2>Explore My Open Source Work</h2>
+                    <p>For more details and insights into my coding practices, visit my repositories.</p>
+                </div>
+                <a href="https://github.com/msalehhayat-70" target="_blank" class="btn btn-outline"
+                    style="border-color: white; color: white;">
+                    <i class="fab fa-github"></i> My GitHub Profile
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info reveal">
+                    <h3>Contact Details</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Feel free to reach out for collaborations
+                        or just a tech chat!</p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>msalehhayat70@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/muhammadsalehhayat70</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>github.com/msalehhayat-70</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contact-form">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Email</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="5" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/msalehhayat-70" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/muhammadsalehhayat70" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="copyright">&copy; 2024 M. SALEH HAYAT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
