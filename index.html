@@ -2,335 +2,711 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MUHAMMAD SALEH HAYAT | Web Developer & AI Specialist</title>
-    <meta name="description"
-        content="Portfolio of Muhammad Saleh Hayat - Web Developer specializing in Agentic AI and Automation.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUHAMMAD SALEH HAYAT | Web Developer & AI Specialist</title>
+  <meta name="description"
+    content="Portfolio of Muhammad Saleh Hayat — BSCS Student, Web Developer specializing in Agentic AI, Automation, and modern web solutions.">
+  <meta name="keywords" content="Muhammad Saleh Hayat, AI Developer, Web Developer, Agentic AI, Python, TypeScript">
+  <meta name="author" content="Muhammad Saleh Hayat">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body data-theme="dark">
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">My Portfolio</a>
-            <div class="nav-links">
-                <a href="#hero">Home</a>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-                <button class="theme-toggle" id="theme-toggle">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ========== LOADER ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">MSH<span>.</span></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket">&lt;</span>MSH<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <!-- Animated background particles -->
+    <div class="hero-bg">
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <div class="hero-content-wrap">
+      <div class="hero-text reveal">
+        <div class="hero-greeting">
+          <span class="greeting-line"></span>
+          <span class="greeting-text">Hello, World 👋</span>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="container">
-            <div style="display: flex; align-items: center; gap: 4rem;" class="hero-flex">
-                <div class="hero-content">
-                    <span class="hero-badge reveal">Open for collaboration</span>
-                    <h1 class="reveal">I'm <span>MUHAMMAD SALEH HAYAT</span></h1>
-                    <h2 style="font-size: 1.5rem; color: var(--text-muted); margin-bottom: 1rem;" class="reveal">Web
-                        Developer | AI Automation & Agentic AI</h2>
-                    <p class="reveal">Building intelligent systems and modern web solutions. Specialized in creating
-                        scalable, automated, and high-performance applications.</p>
-                    <div class="cta-group reveal">
-                        <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
-                        <a href="#contact" class="btn btn-outline">Contact Me</a>
-                    </div>
-                </div>
-                <div class="hero-image reveal">
-                    <div class="profile-wrapper">
-                        <div class="profile-blob"></div>
-                        <img src="assets/profile.png" alt="Muhammad Saleh Hayat">
-                    </div>
-                </div>
-            </div>
+        <h1 class="hero-name">
+          I'm <span class="gradient-text">Muhammad<br>Saleh Hayat</span>
+        </h1>
+        <div class="hero-roles">
+          <span class="role-prefix">I build </span>
+          <span class="typed-roles" id="typed-roles"></span>
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="section-header reveal">
-                <h2>About Me</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p>I am a passionate Web Developer and AI Enthusiast with a focus on building real-world
-                        applications that solve complex problems. My journey involves a blend of modern web technologies
-                        and the exciting world of Agentic AI.</p>
-                    <p>With experience in developing platforms ranging from online course portals to AI-driven
-                        automation tools, I strive to create systems that are not just functional but intelligent. I am
-                        constantly learning and adapting to the latest tech trends to deliver cutting-edge solutions.
-                    </p>
-                    <div class="skills-tags">
-                        <span class="skill-tag">Web Development</span>
-                        <span class="skill-tag">Agentic AI</span>
-                        <span class="skill-tag">Automation</span>
-                        <span class="skill-tag">Problem Solving</span>
-                        <span class="skill-tag">UI/UX Design</span>
-                    </div>
-                </div>
-                <div class="about-stats reveal">
-                    <div class="skill-card" style="margin-bottom: 1.5rem; padding: 1.5rem;">
-                        <h3>Professional Summary</h3>
-                        <p style="margin-top: 1rem;">Specialized in building full-stack applications with a deep
-                            interest in AI integration and intelligent agent systems.</p>
-                    </div>
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-                        <div class="skill-card" style="padding: 1rem;">
-                            <h4 style="color: var(--primary);">20+</h4>
-                            <p>Projects</p>
-                        </div>
-                        <div class="skill-card" style="padding: 1rem;">
-                            <h4 style="color: var(--primary);">AI</h4>
-                            <p>Focused</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <p class="hero-desc">
+          BSCS student | Web Developer | Exploring Agentic AI & AI Automation.
+          Passionate about building intelligent, scalable & high-performance solutions.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Let's Talk</a>
         </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="container">
-            <div class="section-header reveal">
-                <h2>Featured Projects</h2>
-                <p style="color: var(--text-muted);">Explore some of my best work in Web and AI</p>
-                <div class="underline"></div>
-            </div>
-
-            <div class="filter-container reveal">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="web">Web Dev</button>
-                <button class="filter-btn" data-filter="ai">AI / Automation</button>
-                <button class="filter-btn" data-filter="desktop">Desktop / C#</button>
-            </div>
-
-            <div class="projects-grid">
-                <!-- LearnSphere -->
-                <div class="project-card reveal" data-category="web">
-                    <div class="project-content">
-                        <div style="color: var(--primary); margin-bottom: 1rem;"><i
-                                class="fas fa-graduation-cap fa-2x"></i></div>
-                        <h3>LearnSphere</h3>
-                        <p>A comprehensive platform like Coursera or Udemy designed for online learning, featuring
-                            course management and student portals.</p>
-                        <div class="project-footer">
-                            <div class="skills-tags">
-                                <span class="skill-tag" style="font-size: 0.7rem;">React</span>
-                                <span class="skill-tag" style="font-size: 0.7rem;">Node</span>
-                            </div>
-                            <a href="https://github.com/msalehhayat-70/Online-Course-Portal-Learnsphere"
-                                class="project-link" target="_blank">Repo <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- AgroSmart -->
-                <div class="project-card reveal" data-category="web">
-                    <div class="project-content">
-                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-leaf fa-2x"></i></div>
-                        <h3>AgroSmart</h3>
-                        <p>A mobile-optimized application designed for farmers to improve productivity and track crop
-                            health using smart analytics.</p>
-                        <div class="project-footer">
-                            <div class="skills-tags">
-                                <span class="skill-tag" style="font-size: 0.7rem;">Flutter</span>
-                                <span class="skill-tag" style="font-size: 0.7rem;">Firebase</span>
-                            </div>
-                            <a href="https://github.com/msalehhayat-70/AgroSmart" class="project-link"
-                                target="_blank">Repo <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- VideoQuest -->
-                <div class="project-card reveal" data-category="web">
-                    <div class="project-content">
-                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-video fa-2x"></i>
-                        </div>
-                        <h3>VideoQuest</h3>
-                        <p>A multi-platform video downloader for Facebook, TikTok, YouTube, and Instagram with a clean,
-                            responsive UI.</p>
-                        <div class="project-footer">
-                            <div class="skills-tags">
-                                <span class="skill-tag" style="font-size: 0.7rem;">JS</span>
-                                <span class="skill-tag" style="font-size: 0.7rem;">API</span>
-                            </div>
-                            <a href="https://github.com/msalehhayat-70/Video-Quest" class="project-link"
-                                target="_blank">Repo <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- AI Chatbot -->
-                <div class="project-card reveal" data-category="ai">
-                    <div class="project-content">
-                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-robot fa-2x"></i>
-                        </div>
-                        <h3>AI Chatbot (C#)</h3>
-                        <p>Intelligent chatbot built using C#, integrating advanced NLP capabilities to interact with
-                            users effectively.</p>
-                        <div class="project-footer">
-                            <div class="skills-tags">
-                                <span class="skill-tag" style="font-size: 0.7rem;">C#</span>
-                                <span class="skill-tag" style="font-size: 0.7rem;">NLP</span>
-                            </div>
-                            <a href="https://github.com/msalehhayat-70/AIChatbotusingCsharp" class="project-link"
-                                target="_blank">Repo <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Banking System -->
-                <div class="project-card reveal" data-category="desktop">
-                    <div class="project-content">
-                        <div style="color: var(--primary); margin-bottom: 1rem;"><i class="fas fa-university fa-2x"></i>
-                        </div>
-                        <h3>Banking System</h3>
-                        <p>A robust desktop application for managing banking operations, accounts, and secure
-                            transactions built with C#.</p>
-                        <div class="project-footer">
-                            <div class="skills-tags">
-                                <span class="skill-tag" style="font-size: 0.7rem;">.NET</span>
-                                <span class="skill-tag" style="font-size: 0.7rem;">WinForms</span>
-                            </div>
-                            <a href="https://github.com/msalehhayat-70/Banking-Management-System" class="project-link"
-                                target="_blank">Repo <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="hero-socials">
+          <a href="https://github.com/msalehhayat-70" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://www.youtube.com/@msalehhayat" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
         </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" style="background: var(--nav-bg);">
-        <div class="container">
-            <div class="section-header reveal">
-                <h2>Technical Skills</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-card reveal">
-                    <i class="fas fa-code"></i>
-                    <h3>Web Development</h3>
-                    <p>HTML5, CSS3, JavaScript, React, Node.js</p>
-                </div>
-                <div class="skill-card reveal">
-                    <i class="fas fa-brain"></i>
-                    <h3>AI & Automation</h3>
-                    <p>Agentic AI, LLM Integration, Python, Automation Scripts</p>
-                </div>
-                <div class="skill-card reveal">
-                    <i class="fas fa-cube"></i>
-                    <h3>C# Development</h3>
-                    <p>.NET Core, WinForms, C# Desktop Apps</p>
-                </div>
-                <div class="skill-card reveal">
-                    <i class="fas fa-lightbulb"></i>
-                    <h3>Problem Solving</h3>
-                    <p>Algorithms, Data Structures, Efficient System Design</p>
-                </div>
-            </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="profile-card">
+          <div class="profile-glow"></div>
+          <div class="profile-ring"></div>
+          <img src="assets/profile.png" alt="Muhammad Saleh Hayat" class="profile-img" onerror="this.src='https://avatars.githubusercontent.com/u/236629825?v=4'">
+          <div class="profile-badge">
+            <i class="fas fa-circle status-dot"></i>
+            Available for hire
+          </div>
         </div>
-    </section>
-
-    <!-- GitHub Showcase -->
-    <section>
-        <div class="container">
-            <div class="github-banner reveal">
-                <div class="github-info">
-                    <h2>Explore My Open Source Work</h2>
-                    <p>For more details and insights into my coding practices, visit my repositories.</p>
-                </div>
-                <a href="https://github.com/msalehhayat-70" target="_blank" class="btn btn-outline"
-                    style="border-color: white; color: white;">
-                    <i class="fab fa-github"></i> My GitHub Profile
-                </a>
-            </div>
+        <!-- Stats floating cards -->
+        <div class="stat-card stat-card-1">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Projects</span>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="container">
-            <div class="section-header reveal">
-                <h2>Get In Touch</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="contact-container">
-                <div class="contact-info reveal">
-                    <h3>Contact Details</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Feel free to reach out for collaborations
-                        or just a tech chat!</p>
-
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>msalehhayat70@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
-                        <div>
-                            <h4>LinkedIn</h4>
-                            <p>linkedin.com/in/muhammadsalehhayat70</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-github"></i>
-                        <div>
-                            <h4>GitHub</h4>
-                            <p>github.com/msalehhayat-70</p>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form reveal" id="contact-form">
-                    <div class="form-group">
-                        <label>Your Name</label>
-                        <input type="text" placeholder="John Doe" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Your Email</label>
-                        <input type="email" placeholder="john@example.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Message</label>
-                        <textarea rows="5" placeholder="How can I help you?" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-                </form>
-            </div>
+        <div class="stat-card stat-card-2">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">AI Agents</span>
         </div>
-    </section>
+      </div>
+    </div>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="social-links">
-                <a href="https://github.com/msalehhayat-70" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/muhammadsalehhayat70" target="_blank"><i
-                        class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2>Who I Am</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a passionate <strong>Web Developer</strong> and <strong>AI Enthusiast</strong> currently pursuing BSCS. My focus is building real-world intelligent applications that solve complex problems — from automated AI voice agents to full-stack web platforms.
+          </p>
+          <p>
+            My journey spans <strong>Agentic AI</strong>, <strong>AI Automation</strong>, modern web development, and mobile apps. I love blending cutting-edge AI tools with solid software engineering practices to create systems that are not just functional, but truly intelligent.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-robot"></i>
+              <div>
+                <strong>Agentic AI</strong>
+                <span>Voice agents, SEO automation, AI workflows</span>
+              </div>
             </div>
-            <p class="copyright">&copy; 2024 M. SALEH HAYAT. All rights reserved.</p>
+            <div class="highlight-item">
+              <i class="fas fa-code"></i>
+              <div>
+                <strong>Full-Stack Dev</strong>
+                <span>TypeScript, Python, C#, React</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-mobile-alt"></i>
+              <div>
+                <strong>Mobile Apps</strong>
+                <span>Kotlin/Android with ML integration</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
         </div>
-    </footer>
+        <div class="about-info reveal">
+          <div class="info-card">
+            <div class="info-row">
+              <span class="info-label"><i class="fas fa-user"></i> Name</span>
+              <span class="info-value">Muhammad Saleh Hayat</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label"><i class="fas fa-graduation-cap"></i> Degree</span>
+              <span class="info-value">BSCS (In Progress)</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+              <span class="info-value">Pakistan</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label"><i class="fas fa-code-branch"></i> GitHub</span>
+              <a href="https://github.com/msalehhayat-70" target="_blank" class="info-value info-link">msalehhayat-70</a>
+            </div>
+            <div class="info-row">
+              <span class="info-label"><i class="fas fa-language"></i> Focus</span>
+              <span class="info-value">AI Agents & Web Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2>My Projects</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-tabs reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai-agents">🤖 AI Agents</button>
+        <button class="filter-btn" data-filter="web">🌐 Web</button>
+        <button class="filter-btn" data-filter="desktop">🖥️ Desktop Apps</button>
+        <button class="filter-btn" data-filter="mobile">📱 Mobile</button>
+        <button class="filter-btn" data-filter="ml">🧠 ML / Data</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- ===== AI AGENTS ===== -->
+        <div class="project-card featured reveal" data-category="ai-agents">
+          <div class="card-badge featured-badge"><i class="fas fa-star"></i> Featured</div>
+          <div class="card-header">
+            <div class="card-icon ai-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="card-category">AI Agents</div>
+          </div>
+          <h3>Dental Calling AI Agent</h3>
+          <p>An intelligent AI voice agent that autonomously handles dental clinic calls — appointment booking, inquiries, and patient interactions using natural language.</p>
+          <div class="card-tech">
+            <span>Python</span><span>LangChain</span><span>Vapi</span><span>AI Voice</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://youtu.be/qW5kh1u3cGE?si=sGhgntK0vhNk1gyY" target="_blank" rel="noopener" class="btn-demo">
+              <i class="fab fa-youtube"></i> Watch Demo
+            </a>
+            <a href="https://github.com/msalehhayat-70/Ai-voice-Agent-appointment-booking" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured reveal" data-category="ai-agents">
+          <div class="card-badge featured-badge"><i class="fas fa-star"></i> Featured</div>
+          <div class="card-header">
+            <div class="card-icon ai-icon"><i class="fas fa-search"></i></div>
+            <div class="card-category">AI Agents</div>
+          </div>
+          <h3>SEO Agent</h3>
+          <p>A fully autonomous SEO agent that performs keyword research, competitor analysis, and generates optimized content strategies — all powered by AI automation.</p>
+          <div class="card-tech">
+            <span>Python</span><span>CrewAI</span><span>LangChain</span><span>SEO Tools</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://youtu.be/Ax_ksNVJymk?si=P77B5hLXyk8F0mgl" target="_blank" rel="noopener" class="btn-demo">
+              <i class="fab fa-youtube"></i> Watch Demo
+            </a>
+            <a href="https://github.com/msalehhayat-70/Seo-Agent" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="ai-agents">
+          <div class="card-header">
+            <div class="card-icon ai-icon"><i class="fas fa-comments"></i></div>
+            <div class="card-category">AI Agents</div>
+          </div>
+          <h3>AI Chatbot (C#)</h3>
+          <p>A conversational AI chatbot built using Python with C# integration — provides intelligent responses and handles natural language queries.</p>
+          <div class="card-tech">
+            <span>Python</span><span>AI/ML</span><span>NLP</span><span>C#</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/AIChatbotusingCsharp" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== WEB PROJECTS ===== -->
+        <div class="project-card reveal" data-category="web">
+          <div class="card-header">
+            <div class="card-icon web-icon"><i class="fas fa-hospital"></i></div>
+            <div class="card-category">Web Development</div>
+          </div>
+          <h3>Hospital Management System</h3>
+          <p>A comprehensive full-stack hospital management platform — patient records, appointments, staff management, and billing built with TypeScript.</p>
+          <div class="card-tech">
+            <span>TypeScript</span><span>Full-Stack</span><span>Database</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/Hospital-Management-System" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <div class="card-header">
+            <div class="card-icon web-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="card-category">Web Development</div>
+          </div>
+          <h3>LearnSphere — Online Course Portal</h3>
+          <p>A feature-rich online learning platform with course enrollment, video streaming, progress tracking, and certification — inspired by modern EdTech platforms.</p>
+          <div class="card-tech">
+            <span>Python</span><span>Django</span><span>Web Platform</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/Online-Course-Portal-Learnsphere" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <div class="card-header">
+            <div class="card-icon web-icon"><i class="fas fa-tasks"></i></div>
+            <div class="card-category">Web Development</div>
+          </div>
+          <h3>Task Manager</h3>
+          <p>A clean, intuitive task management web app with real-time updates, priority filtering, and deadline tracking — built with HTML/CSS/JS.</p>
+          <div class="card-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/TaskManager" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <div class="card-header">
+            <div class="card-icon web-icon"><i class="fab fa-react"></i></div>
+            <div class="card-category">Web Development</div>
+          </div>
+          <h3>React Projects Collection</h3>
+          <p>A collection of React-based projects showcasing component-driven architecture, state management, and modern CSS styling techniques.</p>
+          <div class="card-tech">
+            <span>React</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/React" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <div class="card-header">
+            <div class="card-icon web-icon"><i class="fas fa-video"></i></div>
+            <div class="card-category">Web Development</div>
+          </div>
+          <h3>Video Quest</h3>
+          <p>A Python-powered video search and discovery platform — helping users find and explore video content intelligently.</p>
+          <div class="card-tech">
+            <span>Python</span><span>API Integration</span><span>Web</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/Video-Quest" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== DESKTOP APPS ===== -->
+        <div class="project-card reveal" data-category="desktop">
+          <div class="card-header">
+            <div class="card-icon desktop-icon"><i class="fas fa-university"></i></div>
+            <div class="card-category">Desktop App</div>
+          </div>
+          <h3>University Result Management System (URMS)</h3>
+          <p>A complete desktop-based result management system for universities — grade entry, GPA calculation, transcript generation, and student records management.</p>
+          <div class="card-tech">
+            <span>C#</span><span>.NET</span><span>SQL Server</span><span>WinForms</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/UNIVERSITY-RESULT-MANAGEMENT-SYSTEM--URMS-" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="desktop">
+          <div class="card-header">
+            <div class="card-icon desktop-icon"><i class="fas fa-landmark"></i></div>
+            <div class="card-category">Desktop App</div>
+          </div>
+          <h3>Banking Management System</h3>
+          <p>A fully-featured banking application with account management, transactions, loan processing, and detailed financial reporting built in C#.</p>
+          <div class="card-tech">
+            <span>C#</span><span>.NET</span><span>SQL</span><span>OOP</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/Banking-Management-System" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== MOBILE ===== -->
+        <div class="project-card reveal" data-category="mobile">
+          <div class="card-header">
+            <div class="card-icon mobile-icon"><i class="fas fa-seedling"></i></div>
+            <div class="card-category">Mobile App</div>
+          </div>
+          <h3>AgroSmart</h3>
+          <p>A smart agriculture Android app helping farmers with crop monitoring, weather insights, and smart recommendations powered by AI/ML models.</p>
+          <div class="card-tech">
+            <span>Kotlin</span><span>Android</span><span>ML</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/AgroSmart" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="mobile">
+          <div class="card-header">
+            <div class="card-icon mobile-icon"><i class="fas fa-flask"></i></div>
+            <div class="card-category">Mobile App</div>
+          </div>
+          <h3>OpenEndedLab</h3>
+          <p>An Android open-ended lab experiment application that guides students through experiments with interactive UI and step-by-step instructions.</p>
+          <div class="card-tech">
+            <span>Kotlin</span><span>Android</span><span>Education</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/OpenEndedLab" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="mobile ml">
+          <div class="card-header">
+            <div class="card-icon ml-icon"><i class="fas fa-brain"></i></div>
+            <div class="card-category">Mobile + ML</div>
+          </div>
+          <h3>Number Guessing App (TFLite)</h3>
+          <p>An Android app that uses TensorFlow Lite to recognize handwritten digits in real-time — a hands-on deep learning mobile implementation.</p>
+          <div class="card-tech">
+            <span>Kotlin</span><span>TensorFlow Lite</span><span>ML</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/NumberGuessingAppTflite" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== ML / DATA ===== -->
+        <div class="project-card reveal" data-category="ml">
+          <div class="card-header">
+            <div class="card-icon ml-icon"><i class="fas fa-car-crash"></i></div>
+            <div class="card-category">ML / Data Science</div>
+          </div>
+          <h3>Traffic Risk Prediction</h3>
+          <p>A machine learning model for predicting traffic accident risk levels based on road conditions, time, weather, and historical data — built with Java ML libraries.</p>
+          <div class="card-tech">
+            <span>Java</span><span>Machine Learning</span><span>Data Analysis</span>
+          </div>
+          <div class="card-demo">
+            <a href="https://github.com/msalehhayat-70/Traffic-Risk-Prediction" target="_blank" rel="noopener" class="btn-code">
+              <i class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Expertise</span>
+        <h2>Skills & Technologies</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid reveal">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-robot"></i></div>
+            <h3>AI & Automation</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag hot"><i class="fas fa-fire-alt"></i> Agentic AI</span>
+            <span class="skill-tag hot"><i class="fas fa-fire-alt"></i> LangChain</span>
+            <span class="skill-tag">CrewAI</span>
+            <span class="skill-tag">Vapi (Voice AI)</span>
+            <span class="skill-tag">OpenAI API</span>
+            <span class="skill-tag">LLMs</span>
+            <span class="skill-tag">AI Automation</span>
+            <span class="skill-tag">Prompt Engineering</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag hot"><i class="fas fa-fire-alt"></i> Python</span>
+            <span class="skill-tag hot"><i class="fas fa-fire-alt"></i> TypeScript</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">Kotlin</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">HTML/CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-globe"></i></div>
+            <h3>Web & Frameworks</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">.NET</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+            <h3>Database & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Mobile & ML</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Android (Kotlin)</span>
+            <span class="skill-tag">TensorFlow Lite</span>
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Data Analysis</span>
+            <span class="skill-tag">NumPy / Pandas</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Concepts</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">Design Patterns</span>
+            <span class="skill-tag">RESTful APIs</span>
+            <span class="skill-tag">Agile</span>
+            <span class="skill-tag">System Design</span>
+            <span class="skill-tag">Problem Solving</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VIDEO DEMOS ========== -->
+  <section id="demos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Live Demos</span>
+        <h2>Agent Demos</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="demos-grid">
+        <div class="demo-card reveal">
+          <div class="demo-thumb">
+            <a href="https://youtu.be/qW5kh1u3cGE?si=sGhgntK0vhNk1gyY" target="_blank" rel="noopener">
+              <img src="https://img.youtube.com/vi/qW5kh1u3cGE/maxresdefault.jpg" alt="Dental Calling Agent Demo" loading="lazy">
+              <div class="demo-play"><i class="fas fa-play"></i></div>
+            </a>
+          </div>
+          <div class="demo-info">
+            <span class="demo-tag"><i class="fas fa-phone-alt"></i> AI Voice Agent</span>
+            <h3>Dental Calling Agent</h3>
+            <p>Watch an AI agent autonomously handle dental clinic appointment calls using natural voice conversation.</p>
+            <a href="https://youtu.be/qW5kh1u3cGE?si=sGhgntK0vhNk1gyY" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fab fa-youtube"></i> Watch on YouTube
+            </a>
+          </div>
+        </div>
+        <div class="demo-card reveal">
+          <div class="demo-thumb">
+            <a href="https://youtu.be/Ax_ksNVJymk?si=P77B5hLXyk8F0mgl" target="_blank" rel="noopener">
+              <img src="https://img.youtube.com/vi/Ax_ksNVJymk/maxresdefault.jpg" alt="SEO Agent Demo" loading="lazy">
+              <div class="demo-play"><i class="fas fa-play"></i></div>
+            </a>
+          </div>
+          <div class="demo-info">
+            <span class="demo-tag"><i class="fas fa-search"></i> SEO Agent</span>
+            <h3>Autonomous SEO Agent</h3>
+            <p>See a fully autonomous SEO agent perform keyword research, competitor analysis, and content strategy generation.</p>
+            <a href="https://youtu.be/Ax_ksNVJymk?si=P77B5hLXyk8F0mgl" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fab fa-youtube"></i> Watch on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's Work Together</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">
+            I'm always open to discussing new opportunities, collaborations, or just a chat about AI and tech. Feel free to reach out!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:msalehhayat70@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-val">msalehhayat70@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/msalehhayat-70" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-val">msalehhayat-70</span>
+              </div>
+            </a>
+            <a href="https://www.youtube.com/@msalehhayat" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-youtube"></i></div>
+              <div>
+                <span class="contact-label">YouTube</span>
+                <span class="contact-val">@msalehhayat</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>MSH<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p>Built with ❤️ by Muhammad Saleh Hayat</p>
+      <div class="footer-socials">
+        <a href="https://github.com/msalehhayat-70" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.youtube.com/@msalehhayat" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Muhammad Saleh Hayat. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
