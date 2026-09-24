@@ -90,29 +90,6 @@ body {
 ::-webkit-scrollbar-track { background: var(--bg-primary); }
 ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 99px; }
 
-/* ==============================
-   CURSOR
-   ============================== */
-.cursor, .cursor-follower {
-  position: fixed;
-  pointer-events: none;
-  z-index: 9999;
-  border-radius: 50%;
-  transition: opacity 0.3s;
-}
-.cursor {
-  width: 8px;
-  height: 8px;
-  background: var(--accent);
-  transform: translate(-50%, -50%);
-}
-.cursor-follower {
-  width: 32px;
-  height: 32px;
-  border: 1.5px solid rgba(99,102,241,0.5);
-  transform: translate(-50%, -50%);
-  transition: transform 0.12s ease;
-}
 @media (hover: none) {
   .cursor, .cursor-follower { display: none; }
 }
